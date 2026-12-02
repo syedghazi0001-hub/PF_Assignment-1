@@ -22,18 +22,22 @@ int main()
 		if(inter_percent>=90&&entrance_marks>=90&&income<=80000)
 		{
 			cout<<"Scholarship Category: GOLD SCHOLARSHIP"<<endl;
+			cout<<"Congratulations!You Qualified for Gold Scholorship....\n";
 		}
 	    else if(inter_percent>=80&&entrance_marks>=80&&income<=120000)
 		{
 			cout<<"Scholarship Category: SILVER SCHOLARSHIP"<<endl;
+			cout<<"Congratulations!You Qualified for Silver Scholorship....\n";
 		}
 	    else if(inter_percent>=70&&entrance_marks>=70&&income<=150000)
 		{
 			cout<<"Scholarship Category: BRONZE SCHOLARSHIP"<<endl;
+			cout<<"Congratulations!You Qualified for Bronze Scholorship....\n";
 		}
 		else
 		{
 			cout<<"Scholarship Category: No Scholarship"<<endl;
+		    cout<<"Soory! you didn't qualified for any scholorship\n";
 		}
 		
 		
